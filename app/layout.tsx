@@ -6,7 +6,6 @@ import { ReduxProvider } from "@/components/ReduxProvider";
 import { ToastContainer } from "@/components/ToastContainer";
 import { QueryProvider } from "@/components/QueryProvider";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import { PerfscopeDev } from "@/components/perfscope-dev";
 
 export const metadata: Metadata = {
   title: "cinmax",
@@ -30,10 +29,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <QueryProvider>
-            <ReduxProvider>
-              <PerfscopeDev />
-              {children}
-            </ReduxProvider>
+            <ReduxProvider>{children}</ReduxProvider>
           </QueryProvider>
           <ToastContainer />
         </ThemeProvider>
