@@ -65,13 +65,13 @@ export const RegisterPlans = ({ onStepChange }: RegisterPlansProps) => {
         <button
           type="button"
           onClick={() => onStepChange(0)}
-          className="rounded-xl border border-foreground/10 px-6 py-3.5 text-sm text-foreground/50 transition-all hover:border-foreground/25 hover:text-foreground"
+          className="rounded-xl border border-foreground/10 px-6 py-3.5 text-sm text-foreground/50 transition-colors hover:border-foreground/25 hover:text-foreground"
         >
           Back
         </button>
         <SubmitButton
           disabled={isPending}
-          className="flex justify-center flex-1 rounded-xl bg-destructive py-3.5 text-sm font-black uppercase tracking-wider text-white shadow-lg shadow-red-900/30 transition-all hover:bg-destructive/60 active:scale-[0.98] mt-0"
+          className="flex justify-center flex-1 rounded-xl bg-destructive py-3.5 text-sm font-black uppercase tracking-wider text-white shadow-lg shadow-red-900/30 transition-[transform,background-color] hover:bg-destructive/60 active:scale-[0.98] mt-0"
         >
           Create Account →
         </SubmitButton>

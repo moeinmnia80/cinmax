@@ -28,7 +28,7 @@ export default function Login() {
             <span>New to Cinemax?</span>
             <Link
               href="/register"
-              className="flex items-center gap-1 text-destructive hover:text-red-400 transition-colors font-medium"
+              className="flex items-center min-h-8 px-1 gap-1 text-destructive hover:text-red-400 transition-colors font-medium"
             >
               Create account <ArrowRight size={13} />
             </Link>

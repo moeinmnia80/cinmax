@@ -11,13 +11,19 @@ export function Broadcast() {
   return (
     <Container className="relative overflow-hidden">
       <Reveal variant="fade" delay={150} className="w-full bg-background">
-        <section className="flex items-center w-full py-14 sm:py-10">
-          <div className="pointer-events-none absolute left-[15%] top-12 size-75 rounded-full bg-destructive/10 blur-[110px]" />
-          <div className="pointer-events-none absolute -right-32 bottom-0 size-96 rounded-full bg-destructive/2.5 blur-[100px]" />
+        <section className="relative flex items-center w-full py-14 sm:py-10">
+          <div
+            aria-hidden
+            className="pointer-events-none absolute left-[15%] top-12 size-48 rounded-full bg-destructive/10 blur-3xl"
+          />
+          <div
+            aria-hidden
+            className="pointer-events-none absolute -right-20 bottom-0 size-56 rounded-full bg-destructive/5 blur-2xl"
+          />
 
-          <div className="flex flex-col items-center gap-10 w-full">
+          <div className="relative flex flex-col items-center gap-10 w-full">
             <BroadcastHeader />
-            <Suspense fallback={<></>}>
+            <Suspense fallback={null}>
               <BroadcastShow data={broadcast} />
             </Suspense>
           </div>

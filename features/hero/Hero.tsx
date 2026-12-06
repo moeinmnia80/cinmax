@@ -42,6 +42,7 @@ export const Hero = ({ searchParams }: Props) => {
         </div>
         <HeroNavActions />
       </nav>
+
       <Suspense fallback={<HeroContentSkeleton />}>
         <HeroContent data={featuredMovies} />
       </Suspense>

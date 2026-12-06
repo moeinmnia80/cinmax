@@ -9,7 +9,7 @@ export async function LoginBackground() {
         priority
         width={1920}
         height={1080}
-        className="w-full h-full object-cover transition-all duration-700 object-[70%] opacity-25"
+        className="w-full h-full object-cover object-[70%] opacity-25"
         loading="eager"
       />
       <div className="absolute inset-0 bg-linear-to-r from-background/20 via-background/40 to-background" />

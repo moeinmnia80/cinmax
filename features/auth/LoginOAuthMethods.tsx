@@ -16,7 +16,8 @@ export const LoginOAuthMethods = () => {
       ].map(({ label, icon }) => (
         <button
           key={label}
-          className="flex items-center justify-center gap-2.5 border border-white/10 hover:border-white/25 bg-white/3 hover:bg-white/6 rounded-xl py-3 text-white/70 hover:text-white text-sm transition-all"
+          type="button"
+          className="flex items-center justify-center gap-2.5 border border-white/10 hover:border-white/25 bg-white/3 hover:bg-white/6 rounded-xl py-3 text-white/70 hover:text-white text-sm transition-colors"
         >
           {icon}
           {label}

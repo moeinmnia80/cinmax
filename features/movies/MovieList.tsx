@@ -22,7 +22,7 @@ export const MovieList = ({ data }: { data: Promise<MovieType[]> }) => {
                   src={movie.image}
                   alt={movie.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, 351px"
+                  sizes="(max-width: 768px) 160px, 240px"
                   loading="lazy"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />

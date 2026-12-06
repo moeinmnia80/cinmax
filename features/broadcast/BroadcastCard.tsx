@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import Image from "next/image";
 
 import { formatDuration } from "@/utils";
 import type { BroadcastsData } from "@/data/broadcast";
@@ -31,7 +31,7 @@ export const BroadcastCard = ({ item }: { item: Broadcast; index: number }) => {
             src={media.image}
             alt={media.title}
             fill
-            sizes="(max-width: 768px) 100vw, 351px"
+            sizes="(max-width: 768px) 160px, 240px"
             loading="lazy"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />

@@ -6,7 +6,7 @@ export const RegisterAccountHeader = () => {
       <h1 className="text-3xl font-black text-white uppercase leading-tight mb-1">
         Create Account
       </h1>
-      <p className="text-white/40 text-sm">
+      <p className="text-white/65 text-sm">
         Already have one?{" "}
         <Link
           href="/login"

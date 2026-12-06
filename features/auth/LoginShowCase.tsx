@@ -23,8 +23,8 @@ export const LoginShowCase = () => {
             src={m.image}
             alt={m.title}
             priority
-            width={1920}
-            height={1080}
+            width={m.width}
+            height={m.height}
             loading="eager"
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           />

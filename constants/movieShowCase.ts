@@ -4,24 +4,32 @@ export const showcaseMovies = [
     rating: "9.2",
     genre: "Action · Adventure · Drama · Fantasy",
     image: "/images/poster-1.webp",
+    width: 272,
+    height: 400,
   },
   {
     title: "Rings Of Powers",
     rating: "6.8",
     genre: "Action · Adventure · Drama · Fantasy · Mystery",
     image: "/images/poster-2.webp",
+    width: 112,
+    height: 161,
   },
   {
     title: "Breaking Bad",
     rating: "9.5",
     genre: "Crime · Drama · Thriller · Western",
     image: "/images/poster-3.webp",
+    width: 112,
+    height: 161,
   },
   {
     title: "The Dark knight",
     rating: "9.1",
     genre: "Action · Crime · Drama",
     image: "/images/poster-4.webp",
+    width: 112,
+    height: 161,
   },
 ];
 

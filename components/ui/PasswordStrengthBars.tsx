@@ -18,7 +18,7 @@ export const PasswordStrengthBars = ({ score }: PasswordStrengthProps) => {
         {Array.from({ length: 4 }).map((_, index) => (
           <div
             key={index}
-            className={`h-0.5 rounded-full transition-all duration-300 ${getBarColor(index)} ${score ? "visible" : "invisible"}`}
+            className={`h-0.5 rounded-full transition-[background-color,opacity] duration-300 ${getBarColor(index)} ${score ? "visible" : "invisible"}`}
           />
         ))}
       </div>

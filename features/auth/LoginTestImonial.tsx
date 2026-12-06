@@ -18,10 +18,10 @@ export const LoginTestImonial = () => {
         <Image
           src={testimonials[0].avatar}
           alt={testimonials[0].name}
-          width={200}
-          height={200}
+          width={30}
+          height={30}
           loading="eager"
-          className="w-9 h-9 rounded-full object-cover border border-white/15"
+          className="size-7.5 rounded-full object-cover border border-white/15"
         />
         <div>
           <p className="text-white text-sm font-bold">{testimonials[0].name}</p>

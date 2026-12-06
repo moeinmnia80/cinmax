@@ -1,9 +1,9 @@
 import { Hero } from "@/features/server";
 import { MobileMenu } from "@/features/client";
 
-import { Broadcast } from "@/features/broadcast/Broadcast";
 import { Movies } from "@/features/movies/Movies";
 import { Serials } from "@/features/serials/Serials";
+import { Broadcast } from "@/features/broadcast/Broadcast";
 
 interface HomePageProps {
   searchParams: Promise<{ search?: string }>;

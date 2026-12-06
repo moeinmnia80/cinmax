@@ -48,16 +48,16 @@ export const LoginForm = () => {
       <div className="flex items-center justify-between">
         <label className="flex items-center justify-start gap-3">
           <input name="remember" type="checkbox" className="size-0 peer" />
-          <span className="peer-checked:*:inline-block w-5 h-5 rounded flex items-center justify-center peer-checked:bg-destructive border border-foreground/10 transition-all shrink-0">
+          <span className="peer-checked:*:inline-block w-5 h-5 rounded flex items-center justify-center peer-checked:bg-destructive border border-foreground/10 transition-colors shrink-0">
             <Check size={15} className="hidden text-foreground" />
           </span>
-          <div className="flex flex-wrap items-center text-sm font-normal text-foreground/20 gap-0.5">
+          <div className="flex flex-wrap items-center text-sm font-normal text-foreground/65 gap-0.5">
             Keep me signed in
           </div>
         </label>
         <Link
           href="/forgot-password"
-          className="text-xs text-white/40 hover:text-white/70 transition-colors"
+          className="inline-flex items-center min-h-8 px-1 text-xs text-white/70 hover:text-white transition-colors"
         >
           Forgot password?
         </Link>

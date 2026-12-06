@@ -90,7 +90,7 @@ export const RegisterAccount = ({ onStepChange }: RegisterAccountProps) => {
 
       <label className="flex items-center gap-3">
         <input name="terms" type="checkbox" className="size-0 peer" />
-        <span className="peer-checked:*:inline-block w-5 h-5 rounded flex items-center justify-center  peer-checked:bg-destructive border border-foreground/10 transition-all shrink-0">
+        <span className="peer-checked:*:inline-block w-5 h-5 rounded flex items-center justify-center peer-checked:bg-destructive border border-foreground/10 transition-colors shrink-0">
           <Check size={15} className="hidden text-foreground" />
         </span>
         <div className="flex flex-wrap items-center gap-0.5">
@@ -111,7 +111,7 @@ export const RegisterAccount = ({ onStepChange }: RegisterAccountProps) => {
       )}
       <SubmitButton
         disabled={!canSubmit || isPending}
-        className="w-full rounded-xl bg-destructive py-4 text-sm font-black uppercase tracking-wider text-foreground shadow-lg shadow-destructive/30 mt-2 transition-all enabled:hover:bg-destructive/60 enabled:active:scale-[0.98]"
+        className="w-full rounded-xl bg-destructive py-4 text-sm font-black uppercase tracking-wider text-foreground shadow-lg shadow-destructive/30 mt-2 transition-[transform,opacity,background-color] enabled:hover:bg-destructive/60 enabled:active:scale-[0.98]"
       >
         Continue →
       </SubmitButton>

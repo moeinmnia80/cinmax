@@ -35,7 +35,7 @@ export const AuthField = ({
     <div className={className}>
       <label
         htmlFor={name}
-        className="mb-2 block text-xs uppercase tracking-widest text-foreground/40"
+        className="mb-2 block text-xs uppercase tracking-widest text-foreground/65"
       >
         {label}
       </label>
@@ -44,7 +44,7 @@ export const AuthField = ({
         <Icon
           size={15}
           aria-hidden
-          className="absolute left-4 top-1/2 -translate-y-1/2 text-foreground/30"
+          className="absolute left-4 top-1/2 -translate-y-1/2 text-foreground/65"
         />
         <input
           {...props}
@@ -54,7 +54,7 @@ export const AuthField = ({
           aria-invalid={!!error}
           aria-describedby={error ? errorId : undefined}
           onChange={(e) => name === "password" && setPassword(e.target.value)}
-          className={`w-full rounded-xl border bg-foreground/5 py-3.5 pl-11 text-sm text-foreground placeholder-foreground/25 outline-none transition-all hover:border-foreground/20 focus:border-destructive/60 ${
+          className={`w-full rounded-xl border bg-foreground/5 py-3.5 pl-11 text-sm text-foreground placeholder-foreground/35 outline-none transition-colors hover:border-foreground/20 focus:border-destructive/60 ${
             isPassword ? "pr-12" : "pr-4"
           } ${error ? "border-destructive/60" : "border-foreground/10"}`}
         />
@@ -63,7 +63,7 @@ export const AuthField = ({
             type="button"
             onClick={() => setVisible((v) => !v)}
             aria-label={visible ? "Hide password" : "Show password"}
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-foreground/30 transition-colors hover:text-foreground/60"
+            className="absolute right-2 top-1/2 -translate-y-1/2 size-8 flex items-center justify-center rounded-lg text-foreground/30 transition-colors hover:text-foreground/60"
           >
             {visible ? <EyeOff size={15} /> : <Eye size={15} />}
           </button>

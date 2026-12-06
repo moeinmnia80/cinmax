@@ -15,7 +15,7 @@ export const RegisterFeatureList = () => {
           <div className="w-5 h-5 rounded-full bg-destructive/20 border border-destructive/40 flex items-center justify-center shrink-0">
             <Check size={10} className="text-destructive" />
           </div>
-          <span className="text-white/70 text-sm">{feature}</span>
+          <span className="text-foreground/65 text-sm">{feature}</span>
         </li>
       ))}
     </ul>
